@@ -6,6 +6,7 @@
   
 [![Mail](https://img.shields.io/badge/ycl0514%40naver.com-03C75A?style=flat&logo=gmail&logoColor=white)](mailto:ycl0514@naver.com)
 [![GitHub](https://img.shields.io/badge/chae--ring-181717?style=flat&logo=github&logoColor=white)](https://github.com/chae-ring)
+[![Velog](https://img.shields.io/badge/velog-20C997?style=flat&logo=velog&logoColor=white)](https://velog.io/@chae-ring/)
 
 </div>
 
@@ -37,26 +38,53 @@
 ```2026.11``` <b>ADsP</b> <br/> <br/>
 
 
-## Tech Studying
+## Tech Stack
+
+**Language** <br/>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 
 **Backend** <br/>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
 
 **Frontend** <br/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square"/>
+  <img src="https://img.shields.io/badge/styled--components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white"/>
+
+**Desktop** <br/>
   <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white"/>
 
 **Database** <br/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 
 **DevOps** <br/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS%20ECR-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square&logo=amazonaws&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+
+**AI** <br/>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
 
 
 ## Project
@@ -70,7 +98,7 @@
 | 블러핑 (Bluffing) | 마피아 게임 규칙을 활용한 세대 간 소통형 실시간 채팅 및 투표 서비스 | [보기](https://github.com/chae-ring/2025_SEASONTHON_TEAM_87_BE) |
 | 스튜디오 우당탕탕 | 사회혁신 프로젝트의 의뢰부터 진행 과정, 결과물 아카이빙까지 지원하는 웹 플랫폼 | [보기](https://github.com/studio-udtt) |
 | MCMoments | AI 아트워크의 정품 인증과 디지털 보증서 발급 및 소유 제품 관리를 지원하는 서비스 | [보기](https://github.com/chae-ring/2026_LIKELION_HACKATHON) |
-| Decko | Claude와 대화하며 웹으로 PPT를 만들고, 같은 모양의 PPTX로 내보내는 데스크톱 앱 : 덱코 | [보기](https://github.com/deckoparty/decko) |
+| Decko | Claude와 대화하며 웹으로 PPT를 만들고, 같은 모양의 PPTX로 내보내는 데스크톱 앱 : 덱코 | [보기](https://github.com/deckoparty) |
 
 
 ## Contributions
