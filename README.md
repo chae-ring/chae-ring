@@ -13,7 +13,7 @@
 ```2026.07 - ``` <b>현장실습 - 시선아이티(Developer)</b> <br/> <br/>
 
 ## Education
-```2022.03 - ``` <b>컴퓨터공학과</b> <br/> <br/>
+```2022.03 - ``` <b>단국대학교 컴퓨터공학과</b> <br/> <br/>
 
 ## Activities
 ```2024.09 - 2024.12``` <b>TMAX ACADEMY TABA 6기</b> <br/> <br/>
@@ -29,6 +29,7 @@
 ```2026.01``` <b>기업데이터 활용 아이디어 해커톤 경진대회 - 우수상</b> <br/> <br/>
 ```2026.06``` <b>2026 컨소시엄 캡스톤디자인 경진대회 - 장려상</b> <br/> <br/>
 ```2026.08``` <b>멋쟁이사자처럼 대학 14기 중앙 해커톤 ‘Animal League’ — SJF TRACK 입상</b> <br/> <br/>
+```2026.11``` <b>2026 캡스톤 페스티벌 - 우수상</b> <br/> <br/>
 
 ## Certification
 ```2024.09``` <b>SQLD (SQL 개발자)</b> <br/> <br/>
@@ -37,16 +38,25 @@
 
 
 ## Tech Studying
-<p>
-  <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> 
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> 
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/> </br>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> 
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+
+**Backend** <br/>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+
+**Frontend** <br/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white"/>
+
+**Database** <br/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+
+**DevOps** <br/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
 
 
 ## Project
@@ -60,5 +70,13 @@
 | 블러핑 (Bluffing) | 마피아 게임 규칙을 활용한 세대 간 소통형 실시간 채팅 및 투표 서비스 | [보기](https://github.com/chae-ring/2025_SEASONTHON_TEAM_87_BE) |
 | 스튜디오 우당탕탕 | 사회혁신 프로젝트의 의뢰부터 진행 과정, 결과물 아카이빙까지 지원하는 웹 플랫폼 | [보기](https://github.com/studio-udtt) |
 | MCMoments | AI 아트워크의 정품 인증과 디지털 보증서 발급 및 소유 제품 관리를 지원하는 서비스 | [보기](https://github.com/chae-ring/2026_LIKELION_HACKATHON) |
+| Decko | Claude와 대화하며 웹으로 PPT를 만들고, 같은 모양의 PPTX로 내보내는 데스크톱 앱 : 덱코 | [보기](https://github.com/deckoparty/decko) |
 
 
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chae-ring/chae-ring/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chae-ring/chae-ring/output/github-snake.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/chae-ring/chae-ring/output/github-snake.svg" />
+</picture>
