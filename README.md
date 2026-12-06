@@ -7,6 +7,7 @@
 [![Mail](https://img.shields.io/badge/ycl0514%40naver.com-03C75A?style=flat&logo=gmail&logoColor=white)](mailto:ycl0514@naver.com)
 [![GitHub](https://img.shields.io/badge/chae--ring-181717?style=flat&logo=github&logoColor=white)](https://github.com/chae-ring)
 [![Velog](https://img.shields.io/badge/velog-20C997?style=flat&logo=velog&logoColor=white)](https://velog.io/@chae-ring/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white)](https://chae-ring.github.io/portfolio_v2/)
 ![Visitors](https://komarev.com/ghpvc/?username=chae-ring&style=flat&color=00C9A7&label=visitors)
 
 </div>
